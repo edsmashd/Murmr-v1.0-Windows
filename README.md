@@ -66,4 +66,4 @@ Issues, requests, questions: [github.com/edsmashd/murmur-v3/issues](https://gith
 
 ## License
 
-Murmr binary is (C) 2026 Edward Saperia. Released under proprietary licence (see in-app Terms of Service). The bundled open-source models retain their own upstream licences.
+Murmr binary is (C) 2026 Edward Ashdown. Released under proprietary licence (see in-app Terms of Service). The bundled open-source models retain their own upstream licences.
