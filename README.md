@@ -62,7 +62,7 @@ Murmr is local-first. Your audio, transcripts, and notes never leave your machin
 
 ## Support
 
-Issues, requests, questions: [github.com/edsmashd/murmur-v3/issues](https://github.com/edsmashd/murmur-v3/issues).
+Issues, requests, questions: [hello@murmr.tech](mailto:hello@murmr.tech) or the [contact page](https://murmr.tech/faq-contact).
 
 ## License
 
